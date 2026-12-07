@@ -5056,6 +5056,8 @@ MonoBehaviour:
   parts:
   - transform: {fileID: 1641111449}
     localTravel: {x: 0, y: 2.82, z: 0}
+  - transform: {fileID: 2064900043}
+    localTravel: {x: 0, y: 2.82, z: 0}
   indicator: {fileID: 0}
   activeMaterial: {fileID: 2100000, guid: a72c13a30eba1ae4ca6cb8c871d6945b, type: 2}
 --- !u!1 &958268111
@@ -8488,6 +8490,8 @@ MonoBehaviour:
   radius: 1.78
   parts:
   - transform: {fileID: 1641111433}
+    localTravel: {x: 0, y: 2.82, z: 0}
+  - transform: {fileID: 1479244563}
     localTravel: {x: 0, y: 2.82, z: 0}
   indicator: {fileID: 0}
   activeMaterial: {fileID: 2100000, guid: a72c13a30eba1ae4ca6cb8c871d6945b, type: 2}
